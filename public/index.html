@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kisantech — Smart Milk Collection for Africa's Dairy Future</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: { 50: '#f0fdf4', 100: '#dcfce7', 200: '#bbf7d0', 300: '#86efac', 400: '#4ade80', 500: '#22c55e', 600: '#16a34a', 700: '#15803d', 800: '#166534', 900: '#14532d' }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-white text-gray-800 antialiased">
+
+<!-- Nav -->
+<nav class="fixed top-0 w-full bg-white/90 backdrop-blur border-b border-gray-100 z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
+    <img src="Logo.png" alt="Kisantech" class="h-10">
+    <div class="flex items-center gap-3">
+      <a href="/slides" class="text-gray-600 hover:text-brand-600 text-sm font-semibold transition">Slides</a>
+      <a href="#cta" class="bg-brand-600 hover:bg-brand-700 text-white px-5 py-2 rounded-full text-sm font-semibold transition">Request a Demo</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="pt-28 pb-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto text-center">
+  <img src="logo-drop.png" alt="" class="h-20 mx-auto mb-6">
+  <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-gray-900 leading-tight">
+    Turn every liter of milk<br class="hidden sm:block">into <span class="text-brand-600">data you can trust</span>.
+  </h1>
+  <p class="mt-6 text-lg sm:text-xl text-gray-500 max-w-3xl mx-auto">
+    Kisantech helps collection centers capture milk volume, fat content, and farmer records — instantly, offline, and without paper.
+  </p>
+  <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
+    <a href="#cta" class="bg-brand-600 hover:bg-brand-700 text-white px-8 py-3 rounded-full text-lg font-semibold transition">Request a Demo</a>
+    <a href="#how-it-works" class="border border-gray-300 hover:border-brand-400 text-gray-700 px-8 py-3 rounded-full text-lg font-semibold transition">Watch How It Works</a>
+  </div>
+</section>
+
+<!-- Problem Statement -->
+<section class="py-20 px-4 sm:px-6 lg:px-8 bg-gray-50">
+  <div class="max-w-3xl mx-auto text-center">
+    <p class="text-brand-600 font-semibold text-sm tracking-widest uppercase">Paper Logs Slow You Down. Disputes Cost You Money.</p>
+    <p class="mt-4 text-lg text-gray-600 leading-relaxed">
+      Dairy collection centers struggle with handwritten records — lost pages, miscalculated fat premiums, and delays in paying farmers. Kisantech replaces the notebook with a simple mobile app that works even when the network doesn't.
+    </p>
+  </div>
+</section>
+
+<!-- How It Works -->
+<section id="how-it-works" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+  <h2 class="text-3xl sm:text-4xl font-bold text-center tracking-tight">How It Works</h2>
+  <div class="mt-12 grid gap-8 sm:grid-cols-3">
+    <div class="text-center">
+      <div class="w-16 h-16 bg-brand-100 text-brand-700 rounded-2xl flex items-center justify-center text-2xl font-extrabold mx-auto">1</div>
+      <h3 class="font-bold text-lg mt-4">Record</h3>
+      <p class="mt-2 text-sm text-gray-600">Vendor selects the farmer, enters liters and fat% — or connects a Bluetooth scale. Takes 5 seconds.</p>
+    </div>
+    <div class="text-center">
+      <div class="w-16 h-16 bg-brand-100 text-brand-700 rounded-2xl flex items-center justify-center text-2xl font-extrabold mx-auto">2</div>
+      <h3 class="font-bold text-lg mt-4">Sync</h3>
+      <p class="mt-2 text-sm text-gray-600">Offline first. Data stores on the phone. When signal returns, everything uploads automatically to the admin dashboard.</p>
+    </div>
+    <div class="text-center">
+      <div class="w-16 h-16 bg-brand-100 text-brand-700 rounded-2xl flex items-center justify-center text-2xl font-extrabold mx-auto">3</div>
+      <h3 class="font-bold text-lg mt-4">See the Big Picture</h3>
+      <p class="mt-2 text-sm text-gray-600">Center manager opens the dashboard to view total milk per day, per farmer, per shift. Export reports, spot trends, and prepare payouts.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Key Features -->
+<section class="py-20 px-4 sm:px-6 lg:px-8 bg-gray-50">
+  <div class="max-w-7xl mx-auto">
+    <h2 class="text-3xl sm:text-4xl font-bold text-center tracking-tight">Key Features</h2>
+    <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm">
+        <div class="text-3xl mb-3">📱</div>
+        <h3 class="font-bold text-lg text-brand-800">Works Without Internet</h3>
+        <p class="mt-2 text-sm text-gray-600">No Wi‑Fi? No problem. Collect milk in remote areas — data syncs later.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm">
+        <div class="text-3xl mb-3">🧮</div>
+        <h3 class="font-bold text-lg text-brand-800">Automatic Price Calculation</h3>
+        <p class="mt-2 text-sm text-gray-600">Enter volume and fat% — Kisantech applies your rate card instantly. No manual math.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm">
+        <div class="text-3xl mb-3">🖨️</div>
+        <h3 class="font-bold text-lg text-brand-800">Instant Farmer Receipt</h3>
+        <p class="mt-2 text-sm text-gray-600">Print or share via WhatsApp a receipt showing liters, fat%, and earned amount.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm">
+        <div class="text-3xl mb-3">📊</div>
+        <h3 class="font-bold text-lg text-brand-800">Admin Dashboard</h3>
+        <p class="mt-2 text-sm text-gray-600">See cumulative milk by center, farmer rankings, and quality analytics — all in one place.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Benefits by Audience -->
+<section class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+  <h2 class="text-3xl sm:text-4xl font-bold text-center tracking-tight">Built for Everyone in the Chain</h2>
+  <div class="mt-12 grid gap-8 sm:grid-cols-2">
+    <div class="bg-brand-50 rounded-2xl p-6 border border-brand-100">
+      <h3 class="font-bold text-xl text-brand-800">For Collection Center Owners</h3>
+      <ul class="mt-4 space-y-2 text-sm text-gray-600">
+        <li class="flex items-start gap-2"><span class="text-brand-600 font-bold mt-0.5">✓</span> Stop losing paper records</li>
+        <li class="flex items-start gap-2"><span class="text-brand-600 font-bold mt-0.5">✓</span> Pay farmers faster and more accurately</li>
+        <li class="flex items-start gap-2"><span class="text-brand-600 font-bold mt-0.5">✓</span> Build trust with transparent, digital history</li>
+      </ul>
+    </div>
+    <div class="bg-brand-50 rounded-2xl p-6 border border-brand-100">
+      <h3 class="font-bold text-xl text-brand-800">For Vendors (Field Staff)</h3>
+      <ul class="mt-4 space-y-2 text-sm text-gray-600">
+        <li class="flex items-start gap-2"><span class="text-brand-600 font-bold mt-0.5">✓</span> Simple, thumb‑friendly interface</li>
+        <li class="flex items-start gap-2"><span class="text-brand-600 font-bold mt-0.5">✓</span> No typing errors — large buttons and validations</li>
+        <li class="flex items-start gap-2"><span class="text-brand-600 font-bold mt-0.5">✓</span> Works in bright sun, rain, or low battery</li>
+      </ul>
+    </div>
+    <div class="bg-brand-50 rounded-2xl p-6 border border-brand-100">
+      <h3 class="font-bold text-xl text-brand-800">For Dairy Processors &amp; Cooperatives</h3>
+      <ul class="mt-4 space-y-2 text-sm text-gray-600">
+        <li class="flex items-start gap-2"><span class="text-brand-600 font-bold mt-0.5">✓</span> Receive daily volume forecasts from each center</li>
+        <li class="flex items-start gap-2"><span class="text-brand-600 font-bold mt-0.5">✓</span> Trace milk quality back to individual farmer</li>
+        <li class="flex items-start gap-2"><span class="text-brand-600 font-bold mt-0.5">✓</span> Reduce rejection disputes with timestamped data</li>
+      </ul>
+    </div>
+    <div class="bg-brand-50 rounded-2xl p-6 border border-brand-100">
+      <h3 class="font-bold text-xl text-brand-800">For Farmers</h3>
+      <ul class="mt-4 space-y-2 text-sm text-gray-600">
+        <li class="flex items-start gap-2"><span class="text-brand-600 font-bold mt-0.5">✓</span> Fair payment based on actual fat content</li>
+        <li class="flex items-start gap-2"><span class="text-brand-600 font-bold mt-0.5">✓</span> No more "lost records"</li>
+        <li class="flex items-start gap-2"><span class="text-brand-600 font-bold mt-0.5">✓</span> Build a milk delivery history that can help access credit</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Dashboard Preview -->
+<section class="py-20 px-4 sm:px-6 lg:px-8 bg-gray-50">
+  <div class="max-w-3xl mx-auto text-center">
+    <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">See the Cumulative Data That Matters</h2>
+    <div class="mt-10 grid gap-4 sm:grid-cols-2 text-left">
+      <div class="bg-white rounded-xl p-5 border border-gray-100 shadow-sm">
+        <p class="text-sm text-gray-500">Today's collection</p>
+        <p class="text-2xl font-extrabold text-brand-700">1,240 L</p>
+      </div>
+      <div class="bg-white rounded-xl p-5 border border-gray-100 shadow-sm">
+        <p class="text-sm text-gray-500">Average fat %</p>
+        <p class="text-2xl font-extrabold text-brand-700">3.8%</p>
+      </div>
+      <div class="bg-white rounded-xl p-5 border border-gray-100 shadow-sm">
+        <p class="text-sm text-gray-500">Top farmer today</p>
+        <p class="text-2xl font-extrabold text-brand-700">Mwangi J. — 42 L</p>
+      </div>
+      <div class="bg-white rounded-xl p-5 border border-gray-100 shadow-sm">
+        <p class="text-sm text-gray-500">This week</p>
+        <p class="text-2xl font-extrabold text-brand-700">8,450 L</p>
+      </div>
+    </div>
+    <p class="mt-8 text-sm text-gray-500">Trend charts for daily, weekly, and monthly collection. <strong>Exportable to Excel or PDF.</strong></p>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+  <h2 class="text-3xl sm:text-4xl font-bold text-center tracking-tight">Trusted by Collection Centers</h2>
+  <div class="mt-12 grid gap-8 sm:grid-cols-2">
+    <div class="bg-brand-50 rounded-2xl p-8 border border-brand-100">
+      <p class="text-gray-700 italic leading-relaxed">"We used to spend 2 hours every evening adding up receipts. Now Kisantech does it in 2 seconds. No more arguments with farmers about 'missing' liters."</p>
+      <p class="mt-4 text-sm font-semibold text-brand-800">Grace M.</p>
+      <p class="text-xs text-gray-500">Center Manager, Kiambu</p>
+    </div>
+    <div class="bg-brand-50 rounded-2xl p-8 border border-brand-100">
+      <p class="text-gray-700 italic leading-relaxed">"The offline mode is a lifesaver. Our center is in a valley with zero signal — but we never miss an entry."</p>
+      <p class="mt-4 text-sm font-semibold text-brand-800">Peter O.</p>
+      <p class="text-xs text-gray-500">Vendor, Nakuru</p>
+    </div>
+  </div>
+</section>
+
+<!-- Pricing -->
+<section class="py-20 px-4 sm:px-6 lg:px-8 bg-gray-50">
+  <div class="max-w-3xl mx-auto text-center">
+    <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">Simple, Transparent Pricing</h2>
+    <div class="mt-10 bg-white rounded-2xl p-8 border border-gray-200 shadow-sm">
+      <p class="text-5xl font-extrabold text-brand-700">$15<span class="text-lg text-gray-500 font-normal">/center/month</span></p>
+      <ul class="mt-6 space-y-2 text-left max-w-xs mx-auto text-sm text-gray-600">
+        <li class="flex items-start gap-2"><span class="text-brand-600 font-bold mt-0.5">✓</span> No per‑farmer fees</li>
+        <li class="flex items-start gap-2"><span class="text-brand-600 font-bold mt-0.5">✓</span> Free onboarding &amp; support</li>
+        <li class="flex items-start gap-2"><span class="text-brand-600 font-bold mt-0.5">✓</span> Hardware bundle optional (scale + printer)</li>
+      </ul>
+      <p class="mt-6 text-sm font-semibold text-brand-700">First 3 months free for pilot centers.</p>
+      <a href="#cta" class="inline-block mt-6 bg-brand-600 hover:bg-brand-700 text-white px-8 py-3 rounded-full font-semibold transition">Start Free Trial</a>
+    </div>
+  </div>
+</section>
+
+<!-- Final CTA -->
+<section id="cta" class="py-24 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto text-center">
+  <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-gray-900">Ready to stop chasing paper and start growing your dairy business?</h2>
+  <p class="mt-4 text-lg text-gray-500 max-w-2xl mx-auto">
+    Join early‑adopter centers already using Kisantech to collect milk, reduce disputes, and gain insights.
+  </p>
+  <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
+    <a href="#" class="bg-brand-600 hover:bg-brand-700 text-white px-8 py-3 rounded-full text-lg font-semibold transition">Request a Demo</a>
+    <a href="#" class="border border-gray-300 hover:border-brand-400 text-gray-700 px-8 py-3 rounded-full text-lg font-semibold transition">Contact Sales</a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="py-8 border-t border-gray-100 text-center text-sm text-gray-400">
+  <p><img src="logo-drop.png" alt="" class="h-6 inline-block mr-1 align-middle">&copy; 2026 Kisantech — Smart milk collection for Africa's dairy future.</p>
+  <div class="mt-2 space-x-4">
+    <a href="#" class="hover:text-gray-600 transition">Email</a>
+    <a href="#" class="hover:text-gray-600 transition">Phone</a>
+    <a href="#" class="hover:text-gray-600 transition">Privacy Policy</a>
+    <a href="#" class="hover:text-gray-600 transition">Terms of Use</a>
+  </div>
+</footer>
+
+</body>
+</html>
