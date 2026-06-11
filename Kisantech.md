@@ -65,13 +65,13 @@ A farmer with six months of consistent milk delivery can apply for a loan throug
 
 | Stream | Description |
 |---|---|
-| SaaS per center | Monthly subscription ($15–30) for the app, dashboard, and support |
+| SaaS per center | Monthly subscription for the app, dashboard, and support |
 | Transaction fee | Micro-fee per liter paid by the processor, aligned with volume growth |
 | Hardware bundle | One-time sale or rent-to-own of Bluetooth scale, RFID reader, thermal printer |
 | Financial services | Commission on loans and insurance premiums when farmers access credit through our data |
 | Value-added reports | Premium analytics for processors — quality trends, seasonal yields, churn forecasting |
 
-**Pilot pricing:** Free for centers and farmers during the first six months. After onboarding, Lite plan at $10/center/month, full-feature plan at $25/center/month.
+Free for centers and farmers during the first six months.
 
 ---
 
@@ -101,23 +101,11 @@ In-app storefront for discounted feed, AI heat detection, and vaccines. Group pu
 
 ---
 
-## Pricing
-
-**Starts at $15 per center per month**
-
-- No per-farmer fees
-- Free onboarding and support
-- Hardware bundle optional
-
-*First 3 months free for pilot centers.*
-
----
-
 ## Ready to Begin?
 
 Join early-adopter centers already using Kisantech to collect milk, reduce disputes, and gain insights.
 
-**Request a demo** · **Start free trial**
+[**Get started at app.kisantech.com**](https://app.kisantech.com)
 
 ---
 
